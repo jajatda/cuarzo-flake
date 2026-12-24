@@ -3,6 +3,8 @@
   stdenv,
   fetchurl,
   autoPatchelfHook,
+  glib,
+  makeWrapper,
   patchelf,
   zstd,
   gnutar,
@@ -91,6 +93,7 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [
     autoPatchelfHook
+    makeWrapper
     patchelf
     zstd
     gnutar
@@ -193,6 +196,14 @@ stdenv.mkDerivation {
     if [ -e "$out/lib/libcz-skia.so.0" ]; then
       patchelf --replace-needed libSPIRV-Tools.so libSPIRV-Tools-shared.so "$out/lib/libcz-skia.so.0"
     fi
+
+    # Ensure compositor and session launcher can always find shell binaries and gsettings
+    for bin in cz-crystals cuarzo-session; do
+      if [ -f "$out/bin/$bin" ]; then
+        wrapProgram "$out/bin/$bin" \
+          --prefix PATH : "$out/bin:${lib.makeBinPath [ glib ]}"
+      fi
+    done
 
     runHook postInstall
   '';

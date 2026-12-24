@@ -40,6 +40,16 @@ in
     # cz-launchpad, cz-asset-broker, cz-taskd, xdg-desktop-portal-cz, cuarzo-session.target)
     systemd.packages = [ cfg.package ];
 
+    # Prebuilt Arch binaries contain hardcoded /usr/share and /usr/lib asset/plugin paths
+    systemd.tmpfiles.rules = [
+      "L+ /usr/share/fonts/cuarzo - - - - ${cfg.package}/share/fonts/cuarzo"
+      "L+ /usr/share/Kay/Assets - - - - ${cfg.package}/share/Kay/Assets"
+      "L+ /usr/share/Firmament/Assets - - - - ${cfg.package}/share/Firmament/Assets"
+      "L+ /usr/lib/cz-asset-broker/icon-plugins - - - - ${cfg.package}/lib/cz-asset-broker/icon-plugins"
+      "L+ /usr/lib/cz-taskd/tasks - - - - ${cfg.package}/lib/cz-taskd/tasks"
+      "L+ /usr/lib/clap - - - - ${cfg.package}/lib/clap"
+    ];
+
     # PAM service for cz-doorman-lock
     security.pam.services.cz-doorman = { };
 
