@@ -67,7 +67,7 @@ in
 
     fonts.packages = lib.mkIf cfg.installFonts [
       pkgs.inter
-      pkgs.noto-color-emoji
+      pkgs.noto-fonts-color-emoji
     ];
   };
 }

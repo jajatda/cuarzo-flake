@@ -101,7 +101,7 @@ in
 | --- | --- | --- |
 | `enable` | `false` | Enables Cuarzo DE, session entry, portals, `cz-doorman` PAM service, systemd user units, and `/usr/...` asset symlinks |
 | `package` | `inputs.cuarzo.packages.<system>.cuarzo` | Cuarzo package to install (`cuarzo`, `cuarzo-core-de`, `cuarzo-from-source`, or an `.override` result) |
-| `installFonts` | `true` | Installs recommended fonts (`inter` and `noto-color-emoji`) |
+| `installFonts` | `true` | Installs recommended fonts (`inter` and `noto-fonts-color-emoji`) |
 
 ### Customizing components via `.override`
 Available boolean options on `cuarzo`, `cuarzo-core-de`, and `cuarzo-from-source`:
