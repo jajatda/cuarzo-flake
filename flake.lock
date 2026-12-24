@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "cuarzo-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798059388,
+        "narHash": "sha256-KKx+AEH1UP8HPhfPZSIwl5ffzSKPtEZg4BE1PB8+qZI=",
+        "ref": "refs/heads/main",
+        "rev": "7de86fb2eb8246139dd88d865d724219a2c2ab0e",
+        "revCount": 222,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/CuarzoSoftware/Cuarzo"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/CuarzoSoftware/Cuarzo"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "cuarzo-src": "cuarzo-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

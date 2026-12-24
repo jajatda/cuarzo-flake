@@ -1,0 +1,170 @@
+{
+  "baseUrl": "https://download.opensuse.org/repositories/home:/cuarzo/Arch/x86_64",
+  "packages": {
+    "cuarzo-desktop": {
+      "filename": "cuarzo-desktop-0.1.0+git10.b99871e.3-1-any.pkg.tar.zst",
+      "version": "0.1.0+git10.b99871e.3-1",
+      "sha256": "496b4821b37eac0e7e6faff31896c8b2a792739749962d860d50717fec5d5f9e"
+    },
+    "cuarzo-session": {
+      "filename": "cuarzo-session-0.1.0+git14.1b67a87.4-1-any.pkg.tar.zst",
+      "version": "0.1.0+git14.1b67a87.4-1",
+      "sha256": "cc460a27d1e5791d7b7d0d53dd54976143196f363fea16ed2881b8760b0955b3"
+    },
+    "cz-asset-broker": {
+      "filename": "cz-asset-broker-0.1.0+git13.62bd46c.7-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git13.62bd46c.7-1",
+      "sha256": "eddc8b8281217c4ce33f7a90477a8324fbf46759ed8ac0c83ead13af52059b74"
+    },
+    "cz-audiobox": {
+      "filename": "cz-audiobox-0.1.0+git29.635a467.5-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git29.635a467.5-1",
+      "sha256": "56a4f428ba5778872761e4aa64f2191af43e37795ff5a062ff55023f7a3375c3"
+    },
+    "cz-calendar": {
+      "filename": "cz-calendar-0.1.0+git13.582eb1f.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git13.582eb1f.4-1",
+      "sha256": "117b6127870e21efaeb82f6979b01e5e663910bfb2c3ca6648a69eb00409d90b"
+    },
+    "cz-contacts": {
+      "filename": "cz-contacts-0.1.0+git10.2f5f419.3-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git10.2f5f419.3-1",
+      "sha256": "f22115a64ff1a2a6480b17403664defed27022225ec5aad33cfe6dc6e1e8acfb"
+    },
+    "cz-core": {
+      "filename": "cz-core-0.1.0+git82.f286240.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git82.f286240.4-1",
+      "sha256": "6b211f0388484ce22c12c9b3ebc2e78fff7473c40689463fa4d3d9daeb0bbbd1"
+    },
+    "cz-crystals": {
+      "filename": "cz-crystals-0.1.0+git143.8f5eb76.8-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git143.8f5eb76.8-1",
+      "sha256": "318b4a2f9d7313c7234be5e00c7a0600b71a6713a41236eded01bd0cecb7c3e3"
+    },
+    "cz-desk": {
+      "filename": "cz-desk-0.1.0+git44.f94d7ca.6-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git44.f94d7ca.6-1",
+      "sha256": "fe1cf3a5f6a1d4984f91b9d7e2cfe482af0915cec6c719cd707254da55e0060a"
+    },
+    "cz-doorman": {
+      "filename": "cz-doorman-0.1.0+git13.cfd1731.5-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git13.cfd1731.5-1",
+      "sha256": "a5508aa68c0ac6068fe8006b5acca9cca54dfd0d463fcfb4656de1c741c309dd"
+    },
+    "cz-firmament": {
+      "filename": "cz-firmament-0.1.0+git56.5191f19.7-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git56.5191f19.7-1",
+      "sha256": "e36fe4377ba1f61161d27fd5e78ec23f0db683a341e29ea2cc462ea5170762ea"
+    },
+    "cz-gazette": {
+      "filename": "cz-gazette-0.1.0+git15.75308a4.6-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git15.75308a4.6-1",
+      "sha256": "fb57483fb92bbfca3e698aa76e71103ce69b66566338432a8e08a4f2b74b281e"
+    },
+    "cz-heaven": {
+      "filename": "cz-heaven-0.1.0+git45.393192d.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git45.393192d.4-1",
+      "sha256": "5343517f6870fedb4d4eac4b7d54e62a00c6b35f6c2045e6e2a6eb287bb72a5b"
+    },
+    "cz-icon-theme": {
+      "filename": "cz-icon-theme-2026.09.10+git3.db2aa6d.3-1-any.pkg.tar.zst",
+      "version": "2026.09.10+git3.db2aa6d.3-1",
+      "sha256": "186da908901abc9013e175c54c471707ae7bcf6afafa1fcfaa075619ffc54888"
+    },
+    "cz-kay": {
+      "filename": "cz-kay-0.1.0+git211.67117d2.8-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git211.67117d2.8-1",
+      "sha256": "b1a0828028a6c61cca84ae04c0a454ec82cc45b8cd55be284d60b018c0aedb83"
+    },
+    "cz-launchpad": {
+      "filename": "cz-launchpad-0.1.0+git18.f343965.6-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git18.f343965.6-1",
+      "sha256": "9b209f3a4a8a4fc785763bf11fb70ad739cf0b949e72dfb134643c034aa37037"
+    },
+    "cz-levels-pro": {
+      "filename": "cz-levels-pro-0.1.0+git69.b63bd5a.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git69.b63bd5a.4-1",
+      "sha256": "9efa72c120fc339ab80eac30a35716d9870ffe121c7e2ec4f742f25cb76336b2"
+    },
+    "cz-louvre": {
+      "filename": "cz-louvre-3.0.0+git591.0bfdcf2.5-1-x86_64.pkg.tar.zst",
+      "version": "3.0.0+git591.0bfdcf2.5-1",
+      "sha256": "853ec389c090469f027fc538ed6775493fbad527a4fb42caac820e0d367ba251"
+    },
+    "cz-mail": {
+      "filename": "cz-mail-0.1.0+git13.d6ab194.3-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git13.d6ab194.3-1",
+      "sha256": "a978190d1b5da935b298f9272cdb92c4920fb480e27994154b0cd8dce9744ae4"
+    },
+    "cz-marco": {
+      "filename": "cz-marco-0.1.0+git134.6063ac6.6-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git134.6063ac6.6-1",
+      "sha256": "9ba831d9529e497e3070dd7079598bc5b39799a18d13be7d4539cab2392fae5d"
+    },
+    "cz-qtcuarzo": {
+      "filename": "cz-qtcuarzo-0.1.0+git17.fa84f23.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git17.fa84f23.4-1",
+      "sha256": "ab91f5f13c3a3a69f5f0c9dce37e788c49d19aac28b424b2cc7bf9f44fff3282"
+    },
+    "cz-ream": {
+      "filename": "cz-ream-0.1.0+git104.74a3719.5-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git104.74a3719.5-1",
+      "sha256": "e8c85dc0cc7f9aaa88449d2dbe2c42d4547ff47a63e4f798fa8d9965a8c2a366"
+    },
+    "cz-reminders": {
+      "filename": "cz-reminders-0.1.0+git10.58c4d59.3-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git10.58c4d59.3-1",
+      "sha256": "3df7955c8d6fe94e67b956a5eda3ed071547358a945a4aa2267fc2f0acaf4840"
+    },
+    "cz-retina": {
+      "filename": "cz-retina-0.1.0+git11.78fa849.3-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git11.78fa849.3-1",
+      "sha256": "c242accd0574180b905591f29d4dc263baca1b99080ce3580051a24f5c8a0825"
+    },
+    "cz-services": {
+      "filename": "cz-services-0.1.0+git21.118cc3d.6-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git21.118cc3d.6-1",
+      "sha256": "b7ed28c25075f2a951e7a7daec496fbd575102dae2439d871dbe980ff2703d22"
+    },
+    "cz-settings": {
+      "filename": "cz-settings-0.1.0+git43.2227580.7-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git43.2227580.7-1",
+      "sha256": "195a19f57db45c6680c5dfe3927e2b4fcfe9973c7a8b7b02f3292d7d02abc7b3"
+    },
+    "cz-shelf": {
+      "filename": "cz-shelf-0.1.0+git66.065f782.7-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git66.065f782.7-1",
+      "sha256": "679c16c575afdf1af45f5a5472c67e6b39549c45397945bdd818299f91bca508"
+    },
+    "cz-skia": {
+      "filename": "cz-skia-0.1.0+git34.08e964a.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git34.08e964a.4-1",
+      "sha256": "dbc3e836b7972353a014f51be9093a79586f5fe0ddccdae7cf1f0270693a8a20"
+    },
+    "cz-srm": {
+      "filename": "cz-srm-1.0.0+git360.07c0283.4-1-x86_64.pkg.tar.zst",
+      "version": "1.0.0+git360.07c0283.4-1",
+      "sha256": "ead2f6ba400f0e3499f5fb7a7593206a82a4c7f8b21a0206d3211a9233fd9aa6"
+    },
+    "cz-taskd": {
+      "filename": "cz-taskd-0.1.0+git5.bf66969.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git5.bf66969.4-1",
+      "sha256": "f2fe44368395c66020aea5e5092f4e678fd60ec531726fd59e93dc23259ebf30"
+    },
+    "cz-xdgkit": {
+      "filename": "cz-xdgkit-2.0.0+git44.67b258a.4-1-x86_64.pkg.tar.zst",
+      "version": "2.0.0+git44.67b258a.4-1",
+      "sha256": "a7d8012a05b017cb77d8d60f566cb3c8b941d093860f157dee8fc713d37ffea7"
+    },
+    "cz-yoga": {
+      "filename": "cz-yoga-3.2.2+git13.6bbfd07.3-1-x86_64.pkg.tar.zst",
+      "version": "3.2.2+git13.6bbfd07.3-1",
+      "sha256": "695af1de4e0de9ce39bfaa502de39fba0dd06163e3606dfc7d08aabca82d66a6"
+    },
+    "xdg-desktop-portal-cz": {
+      "filename": "xdg-desktop-portal-cz-0.1.0+git14.1b67a87.4-1-x86_64.pkg.tar.zst",
+      "version": "0.1.0+git14.1b67a87.4-1",
+      "sha256": "eba7c8dde2640940dfcd951f6ed82d777139226562762b7726b0f3d0bde11c86"
+    }
+  }
+}

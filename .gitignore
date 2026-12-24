@@ -1,0 +1,15 @@
+# Nix build results
+result
+result-*
+
+# direnv / nix-direnv
+.direnv/
+
+# Python cache (for update-prebuilt.py)
+__pycache__/
+*.py[cod]
+
+# Editor / OS temp files
+*.swp
+*~
+.DS_Store
