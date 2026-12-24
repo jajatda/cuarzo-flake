@@ -148,6 +148,8 @@ stdenv.mkDerivation {
   # CMake is only used by some subproject checks; disable meson's cmake phase
   dontUseCmakeConfigure = true;
 
+  passthru.providedSessions = [ "cuarzo" ];
+
   meta = with lib; {
     description = "The Cuarzo Framework and Desktop Environment for Wayland";
     homepage = "https://github.com/CuarzoSoftware/Cuarzo";

@@ -208,6 +208,8 @@ stdenv.mkDerivation {
     runHook postInstall
   '';
 
+  passthru.providedSessions = [ "cuarzo" ];
+
   meta = with lib; {
     description = "The Cuarzo Framework and Desktop Environment (prebuilt OBS Arch packages)";
     homepage = "https://github.com/CuarzoSoftware/Cuarzo";
