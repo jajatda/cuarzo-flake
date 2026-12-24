@@ -18,14 +18,13 @@ A NixOS flake for installing the [Cuarzo Desktop Environment](https://github.com
 ## Method 1: Install via NixOS Flake
 
 ### `flake.nix`
-Replace `<USER>/<REPO>` with your GitHub repository:
 
 ```nix
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    cuarzo.url = "github:<USER>/<REPO>";
+    cuarzo.url = "github:jajatda/cuarzo-flake";
     # Avoid `nixpkgs.follows` to prevent library version mismatches with prebuilt binaries
   };
 
@@ -66,14 +65,13 @@ sudo nixos-rebuild switch --flake .#<HOST>
 
 ## Method 2: Install via `configuration.nix` (without a system flake)
 
-Make sure flakes are enabled (`nix.settings.experimental-features = [ "nix-command" "flakes" ];`).  
-Replace `<USER>/<REPO>` with your GitHub repository:
+Make sure flakes are enabled (`nix.settings.experimental-features = [ "nix-command" "flakes" ];`).
 
 ```nix
 { pkgs, ... }:
 
 let
-  cuarzo = builtins.getFlake "github:<USER>/<REPO>";
+  cuarzo = builtins.getFlake "github:jajatda/cuarzo-flake";
   system = pkgs.stdenv.hostPlatform.system;
 in
 {
@@ -90,7 +88,7 @@ in
 }
 ```
 
-> **Note:** For reproducible evaluation with `builtins.getFlake`, pin a commit hash (`github:<USER>/<REPO>/<COMMIT>`). When referencing a branch without a commit hash, rebuild with `--impure`:
+> **Note:** For reproducible evaluation with `builtins.getFlake`, pin a commit hash (`github:jajatda/cuarzo-flake/<COMMIT>`). When referencing a branch without a commit hash, rebuild with `--impure`:
 > ```bash
 > sudo nixos-rebuild switch --impure
 > ```
